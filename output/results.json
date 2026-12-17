@@ -1,35 +1,5 @@
 [
   {
-    "channel_id": "sky-news",
-    "channel_name": "Sky News",
-    "group": "英语新闻",
-    "url": "https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8?ads.cdn=https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com&ads.csid=sitesection:SkyNews:Web&manifest.mthost=7a38d30e7dd84cd0872ab4f691c38f58&manifest.region=mediatailor.eu-west-1.amazonaws.com",
-    "region": "OTHER",
-    "source_type": "webpage",
-    "origin": "https://news.sky.com/watch-live",
-    "playable": true,
-    "score": 50.0,
-    "width": 512,
-    "height": 288,
-    "bitrate": null,
-    "error": ""
-  },
-  {
-    "channel_id": "sky-news",
-    "channel_name": "Sky News",
-    "group": "英语新闻",
-    "url": "https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/17501/sde-fast-skynews/master.m3u8",
-    "region": "OTHER",
-    "source_type": "webpage",
-    "origin": "https://news.sky.com/watch-live",
-    "playable": true,
-    "score": 50.0,
-    "width": 512,
-    "height": 288,
-    "bitrate": null,
-    "error": ""
-  },
-  {
     "channel_id": "cbs-news",
     "channel_name": "CBS News",
     "group": "英语新闻",
@@ -54,8 +24,8 @@
     "origin": "https://www.cbsnews.com/live/",
     "playable": true,
     "score": 50.0,
-    "width": 480,
-    "height": 270,
+    "width": 400,
+    "height": 224,
     "bitrate": null,
     "error": ""
   },
@@ -69,8 +39,8 @@
     "origin": "https://www.cbsnews.com/live/",
     "playable": true,
     "score": 50.0,
-    "width": 480,
-    "height": 270,
+    "width": 400,
+    "height": 224,
     "bitrate": null,
     "error": ""
   },
@@ -273,21 +243,6 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
-    "url": "https://travelxp.akamaized.net/625500a7b7013c95fdcc89aa/manifest_v1_29042024_1819.m3u8\\",
-    "region": "OTHER",
-    "source_type": "webpage",
-    "origin": "https://www.travelxp.com/",
-    "playable": false,
-    "score": 0.0,
-    "width": null,
-    "height": null,
-    "bitrate": null,
-    "error": "https://travelxp.akamaized.net/625500a7b7013c95fdcc89aa/manifest_v1_29042024_1819.m3u8\\: Server returned 404 Not Found"
-  },
-  {
-    "channel_id": "travelxp",
-    "channel_name": "Travelxp",
-    "group": "旅游",
     "url": "https://travelxp.akamaized.net/62a06d21dc134a20ca2a21de/manifest_v1_29042024_1803.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
@@ -298,6 +253,21 @@
     "height": null,
     "bitrate": null,
     "error": "https://travelxp.akamaized.net/62a06d21dc134a20ca2a21de/manifest_v1_29042024_1803.m3u8\\: Server returned 404 Not Found"
+  },
+  {
+    "channel_id": "travelxp",
+    "channel_name": "Travelxp",
+    "group": "旅游",
+    "url": "https://travelxp.akamaized.net/625500a7b7013c95fdcc89aa/manifest_v1_29042024_1819.m3u8\\",
+    "region": "OTHER",
+    "source_type": "webpage",
+    "origin": "https://www.travelxp.com/",
+    "playable": false,
+    "score": 0.0,
+    "width": null,
+    "height": null,
+    "bitrate": null,
+    "error": "https://travelxp.akamaized.net/625500a7b7013c95fdcc89aa/manifest_v1_29042024_1819.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
@@ -363,7 +333,7 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
-    "url": "https://travelxp.akamaized.net/60740bc2c34f87fb213eba96/manifest_v1.m3u8\\",
+    "url": "https://travelxp.akamaized.net/5f98191b8522d3c41e0a33f7/manifest_v1.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
     "origin": "https://www.travelxp.com/",
@@ -372,7 +342,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/60740bc2c34f87fb213eba96/manifest_v1.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5f98191b8522d3c41e0a33f7/manifest_v1.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
@@ -393,7 +363,7 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
-    "url": "https://travelxp.akamaized.net/5f98191b8522d3c41e0a33f7/manifest_v1.m3u8\\",
+    "url": "https://travelxp.akamaized.net/60740bc2c34f87fb213eba96/manifest_v1.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
     "origin": "https://www.travelxp.com/",
@@ -402,7 +372,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5f98191b8522d3c41e0a33f7/manifest_v1.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/60740bc2c34f87fb213eba96/manifest_v1.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
@@ -453,6 +423,21 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
+    "url": "https://travelxp.akamaized.net/6095068cce47e81050c57702/manifest_v2.m3u8\\",
+    "region": "OTHER",
+    "source_type": "webpage",
+    "origin": "https://www.travelxp.com/",
+    "playable": false,
+    "score": 0.0,
+    "width": null,
+    "height": null,
+    "bitrate": null,
+    "error": "https://travelxp.akamaized.net/6095068cce47e81050c57702/manifest_v2.m3u8\\: Server returned 404 Not Found"
+  },
+  {
+    "channel_id": "travelxp",
+    "channel_name": "Travelxp",
+    "group": "旅游",
     "url": "https://travelxp.akamaized.net/5f003b1e0816af68744e16c7/manifest_v2.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
@@ -468,7 +453,7 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
-    "url": "https://travelxp.akamaized.net/6095068cce47e81050c57702/manifest_v2.m3u8\\",
+    "url": "https://travelxp.akamaized.net/5f167c858281ec7f46d0f355/manifest_v2.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
     "origin": "https://www.travelxp.com/",
@@ -477,7 +462,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/6095068cce47e81050c57702/manifest_v2.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5f167c858281ec7f46d0f355/manifest_v2.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
@@ -513,21 +498,6 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
-    "url": "https://travelxp.akamaized.net/5f9823438522d3c41e0a33fb/manifest_v1.m3u8\\",
-    "region": "OTHER",
-    "source_type": "webpage",
-    "origin": "https://www.travelxp.com/",
-    "playable": false,
-    "score": 0.0,
-    "width": null,
-    "height": null,
-    "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5f9823438522d3c41e0a33fb/manifest_v1.m3u8\\: Server returned 404 Not Found"
-  },
-  {
-    "channel_id": "travelxp",
-    "channel_name": "Travelxp",
-    "group": "旅游",
     "url": "https://travelxp.akamaized.net/5f98294a8522d3c41e0a3404/manifest_v1.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
@@ -543,7 +513,7 @@
     "channel_id": "travelxp",
     "channel_name": "Travelxp",
     "group": "旅游",
-    "url": "https://travelxp.akamaized.net/5f167c858281ec7f46d0f355/manifest_v2.m3u8\\",
+    "url": "https://travelxp.akamaized.net/5f9823438522d3c41e0a33fb/manifest_v1.m3u8\\",
     "region": "OTHER",
     "source_type": "webpage",
     "origin": "https://www.travelxp.com/",
@@ -552,7 +522,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5f167c858281ec7f46d0f355/manifest_v2.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5f9823438522d3c41e0a33fb/manifest_v1.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
