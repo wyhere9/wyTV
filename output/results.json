@@ -1632,7 +1632,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/6076d5fbc34f87fb213eba99/manifest_v3_hd_02042026_0955.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/6076d5fbc34f87fb213eba99/manifest_v3_hd_02042026_0955.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
