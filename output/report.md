@@ -1,6 +1,6 @@
 # IPTV Maintainer Report
 
-- Candidates discovered: 193
+- Candidates discovered: 194
 - Playable candidates: 6
 - Channels exported: 3
 
