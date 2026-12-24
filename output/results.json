@@ -462,7 +462,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/61ad9686e8326493f45ac487/manifest_v2_hd_24042024_1905.m3u8\\: Server returned 404 Not Found"
+    "error": "[tls @ 0x564163d13700] Error in the pull function.\n[tls @ 0x564163d13700] IO error: Connection timed out\nhttps://travelxp.akamaized.net/61ad9686e8326493f45ac487/manifest_v2_hd_24042024_1905.m3u8\\: Connection timed out"
   },
   {
     "channel_id": "travelxp",
