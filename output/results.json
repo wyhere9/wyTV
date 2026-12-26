@@ -402,7 +402,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "[tls @ 0x55a25eebc700] Error in the pull function.\n[tls @ 0x55a25eebc700] IO error: Connection timed out\nhttps://travelxp.akamaized.net/66a73684085a9800d7fc1b6c/manifest_v2_hd_08082024_1530.m3u8\\: Connection timed out"
+    "error": "https://travelxp.akamaized.net/66a73684085a9800d7fc1b6c/manifest_v2_hd_08082024_1530.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
@@ -627,7 +627,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5f168c368281ec7f46d0f35a/manifest_v2.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5f168c368281ec7f46d0f35a/manifest_v2.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
@@ -657,7 +657,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5eda722846c9074616122fbb/manifest_v2_hd.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5eda722846c9074616122fbb/manifest_v2_hd.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
@@ -732,7 +732,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5eda773246c9074616122fc1/manifest_v2_hd.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5eda773246c9074616122fc1/manifest_v2_hd.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
@@ -747,7 +747,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/6481aad3d114e7801ef54f71/manifest_v2_hd_10052024_1933.m3u8\\: Server returned 404 Not Found"
+    "error": "[tls @ 0x55e4df0fb700] Error in the pull function.\n[tls @ 0x55e4df0fb700] IO error: Connection timed out\nhttps://travelxp.akamaized.net/6481aad3d114e7801ef54f71/manifest_v2_hd_10052024_1933.m3u8\\: Connection timed out"
   },
   {
     "channel_id": "travelxp",
@@ -2682,7 +2682,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/606acfb5dc21b5fe8cffe60c/manifest_v2_hd_06022025_2201.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/606acfb5dc21b5fe8cffe60c/manifest_v2_hd_06022025_2201.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
