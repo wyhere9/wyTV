@@ -54,8 +54,8 @@
     "origin": "https://www.cbsnews.com/live/",
     "playable": true,
     "score": 50.0,
-    "width": 480,
-    "height": 270,
+    "width": 400,
+    "height": 224,
     "bitrate": null,
     "error": ""
   },
@@ -69,8 +69,8 @@
     "origin": "https://www.cbsnews.com/live/",
     "playable": true,
     "score": 50.0,
-    "width": 480,
-    "height": 270,
+    "width": 400,
+    "height": 224,
     "bitrate": null,
     "error": ""
   },
@@ -1272,7 +1272,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/6287952fbd157d817aea0e37/manifest_v1_hd_10052024_0759.m3u8\\: Invalid data found when processing input"
+    "error": "https://travelxp.akamaized.net/6287952fbd157d817aea0e37/manifest_v1_hd_10052024_0759.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
@@ -2142,7 +2142,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5ec753ea46c9074616122f31/manifest_manual_hd_29102026_1151.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5ec753ea46c9074616122f31/manifest_manual_hd_29102026_1151.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
