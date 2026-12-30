@@ -1422,7 +1422,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5ec8b26746c9074616122f3f/manifest_manual_hd_05112026_1205.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/5ec8b26746c9074616122f3f/manifest_manual_hd_05112026_1205.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
@@ -1662,7 +1662,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/60a66e93d659ded70c8f1ebc/manifest_v2_hd_06022025_2107.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/60a66e93d659ded70c8f1ebc/manifest_v2_hd_06022025_2107.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
@@ -1722,7 +1722,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/61b7592e806c7efc0e2ba268/manifest_v2_hd_06022025_1107.m3u8\\: Server returned 404 Not Found"
+    "error": "https://travelxp.akamaized.net/61b7592e806c7efc0e2ba268/manifest_v2_hd_06022025_1107.m3u8\\: Invalid data found when processing input"
   },
   {
     "channel_id": "travelxp",
@@ -2112,7 +2112,7 @@
     "width": null,
     "height": null,
     "bitrate": null,
-    "error": "https://travelxp.akamaized.net/5ec753ea46c9074616122f31/manifest_manual_hd_29102026_1151.m3u8\\: Invalid data found when processing input"
+    "error": "https://travelxp.akamaized.net/5ec753ea46c9074616122f31/manifest_manual_hd_29102026_1151.m3u8\\: Server returned 404 Not Found"
   },
   {
     "channel_id": "travelxp",
